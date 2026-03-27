@@ -1,5 +1,3 @@
-Here's the improved documentation page with grammatical errors fixed while keeping "enji" lowercase throughout:
-
 ## Installing
 The installation process is straightforward, so let's cover it quickly.
 
